@@ -1,0 +1,378 @@
+# VMD for LINUXAMD64, version 1.9.3 (November 30, 2016)
+light 3 on
+color Display Background white
+display depthcue off
+display rendermode GLSL
+axes location Off
+display resetview
+display resetview
+mol addrep 0
+display resetview
+mol new {mpg-BWF_1_00357_2-1_0.cube} type {cube} first 0 last -1 step 1 waitfor 1
+animate style Loop
+mol modstyle 0 0 CPK 0.800000 0.300000 22.000000 22.000000
+mol addrep 0
+mol modstyle 1 0 Isosurface 0.03 0 0 0 1 1
+mol modcolor 1 0 ColorID 1
+mol modmaterial 1 0 Glossy
+mol addrep 0
+mol modstyle 2 0 Isosurface -0.03 0 0 0 1 1
+mol modcolor 2 0 ColorID 0
+mol modmaterial 2 0 Glossy
+material change mirror Opaque 0.15
+material change outline Opaque 0.000000
+material change outlinewidth Opaque 0.0
+material change ambient Glossy 0.1
+material change diffuse Glossy 0.600000
+material change opacity Glossy 0.5
+material change ambient Opaque 0.08
+material change mirror Opaque 0.0
+material change shininess Glossy 1.0
+mol modcolor 0 top ColorID 29
+mol modcolor 1 top ColorID 22
+display distance -7.0
+display height 10
+light 3 on
+color Display Background white
+display depthcue off
+display rendermode GLSL
+axes location Off
+display resetview
+display resetview
+mol addrep 1
+display resetview
+mol new {mpg-BWF_2_01024_2-1_0.cube} type {cube} first 0 last -1 step 1 waitfor 1
+animate style Loop
+mol modstyle 0 1 CPK 0.800000 0.300000 22.000000 22.000000
+mol addrep 1
+mol modstyle 1 1 Isosurface 0.02 0 0 0 1 1
+mol modcolor 1 1 ColorID 1
+mol modmaterial 1 1 Glossy
+mol addrep 1
+mol modstyle 2 1 Isosurface -0.02 0 0 0 1 1
+mol modcolor 2 1 ColorID 0
+mol modmaterial 2 1 Glossy
+material change mirror Opaque 0.15
+material change outline Opaque 0.000000
+material change outlinewidth Opaque 0.0
+material change ambient Glossy 0.1
+material change diffuse Glossy 0.600000
+material change opacity Glossy 0.5
+material change ambient Opaque 0.08
+material change mirror Opaque 0.0
+material change shininess Glossy 1.0
+mol modcolor 0 top ColorID 29
+mol modcolor 1 top ColorID 22
+display distance -7.0
+display height 10
+light 2 on
+mol delrep 0 1
+mol delrep 0 0
+display resetview
+mol addrep 2
+display resetview
+mol new {remaining.xyz} type {xyz} first 0 last -1 step 1 waitfor 1
+animate style Loop
+[atomselect top "index 512 to 611"] setbonds {{514 513} 512 512 {516 517} 515 515 {519 520} 518 518 {523 522} 521 521 {526 525} 524 524 {529 528} 527 527 {532 531} 530 530 {534 535} 533 533 {537 538} 536 536 {541 540} 539 539 {543 544} 542 542 {546 547} 545 545 {550 549} 548 548 {552 553} 551 551 {555 556} 554 554 {558 559} 557 557 {562 561} 560 560 {565 564} 563 563 {568 567} 566 566 {570 571} 569 569 {573 574} 572 572 {576 577} 575 575 {579 580} 578 578 {583 582} 581 581 {585 586} 584 584 {588 589} 587 587 {591 592} 590 590 {594 595} 593 593 {} {598 599} 597 597 {601 602} 600 600 {605 604} 603 603 {607 608} 606 606 {610 611} 609 609}
+display resetview
+mol addrep 3
+display resetview
+mol new {mp11.pdb} type {pdb} first 0 last -1 step 1 waitfor 1
+animate style Loop
+mol color Name
+mol representation CPK 0.800000 0.300000 12.000000 12.000000
+mol selection backbone
+mol material Opaque
+mol modrep 0 3
+mol modcolor 0 3 ResName
+mol modstyle 0 3 NewCartoon 0.300000 10.000000 4.100000 0
+mol color ResName
+mol representation NewCartoon 0.300000 10.000000 4.100000 0
+mol selection backbone
+mol material Opaque
+mol addrep 3
+mol modcolor 1 3 Element
+mol modstyle 1 3 CPK 0.800000 0.300000 12.000000 12.000000
+mol color Element
+mol representation CPK 0.800000 0.300000 12.000000 12.000000
+mol selection backbone
+mol material Opaque
+mol modrep 1 3
+mol color Element
+mol representation CPK 0.800000 0.300000 12.000000 12.000000
+mol selection sidechain or name CA
+mol material Opaque
+mol modrep 1 3
+mol modstyle 1 3 CPK 0.000000 0.300000 12.000000 12.000000
+mol color Element
+mol representation CPK 0.000000 0.300000 12.000000 12.000000
+mol selection sidechain or name CA
+mol material Opaque
+mol addrep 3
+mol color Element
+mol representation CPK 0.000000 0.300000 12.000000 12.000000
+mol selection sidechain or index 179 to 183
+mol material Opaque
+mol modrep 2 3
+mol modstyle 2 3 CPK 0.700000 0.300000 12.000000 12.000000
+mol top 2
+mol modstyle 0 2 CPK 0.700000 0.300000 12.000000 12.000000
+mol modcolor 0 2 Element
+mol modmaterial 0 2 AOShiny
+mol modmaterial 2 3 AOShiny
+mol color Element
+mol representation CPK 0.700000 0.300000 12.000000 12.000000
+mol selection sidechain or index 179 to 183
+mol material AOShiny
+mol modrep 2 3
+mol color Element
+mol representation CPK 0.700000 0.300000 12.000000 12.000000
+mol selection sidechain or index 179 to 183
+mol material AOShiny
+mol modrep 2 3
+color change rgb 101 0.800000 0.800000 0.800000
+color change rgb 102 0.847100 1.000000 1.000000
+color change rgb 103 0.800000 0.486300 1.000000
+color change rgb 104 0.800000 1.000000 0.000000
+color change rgb 105 1.000000 0.709800 0.709800
+color change rgb 106 0.556900 0.556900 0.556900
+color change rgb 107 0.098000 0.098000 0.898000
+color change rgb 108 0.898000 0.000000 0.000000
+color change rgb 109 0.698000 1.000000 1.000000
+color change rgb 110 0.686300 0.886300 0.956900
+color change rgb 111 0.666700 0.356900 0.949000
+color change rgb 112 0.698000 0.800000 0.000000
+color change rgb 113 0.819600 0.647100 0.647100
+color change rgb 114 0.498000 0.600000 0.600000
+color change rgb 115 1.000000 0.498000 0.000000
+color change rgb 116 1.000000 0.776500 0.156900
+color change rgb 117 0.098000 0.937300 0.098000
+color change rgb 118 0.498000 0.819600 0.886300
+color change rgb 119 0.556900 0.247100 0.827500
+color change rgb 120 0.600000 0.600000 0.000000
+color change rgb 121 0.898000 0.898000 0.886300
+color change rgb 122 0.749000 0.756900 0.776500
+color change rgb 123 0.647100 0.647100 0.666700
+color change rgb 124 0.537300 0.600000 0.776500
+color change rgb 125 0.607800 0.478400 0.776500
+color change rgb 126 0.498000 0.478400 0.776500
+color change rgb 127 0.356900 0.427500 1.000000
+color change rgb 128 0.356900 0.478400 0.756900
+color change rgb 129 1.000000 0.478400 0.376500
+color change rgb 130 0.486300 0.498000 0.686300
+color change rgb 131 0.756900 0.556900 0.556900
+color change rgb 132 0.400000 0.556900 0.556900
+color change rgb 133 0.737300 0.498000 0.886300
+color change rgb 134 1.000000 0.627500 0.000000
+color change rgb 135 0.647100 0.129400 0.129400
+color change rgb 136 0.356900 0.729400 0.819600
+color change rgb 137 0.439200 0.176500 0.686300
+color change rgb 138 0.498000 0.400000 0.000000
+color change rgb 139 0.576500 0.988200 1.000000
+color change rgb 140 0.576500 0.878400 0.878400
+color change rgb 141 0.447100 0.756900 0.788200
+color change rgb 142 0.329400 0.709800 0.709800
+color change rgb 143 0.227500 0.619600 0.658800
+color change rgb 144 0.137300 0.556900 0.588200
+color change rgb 145 0.039200 0.486300 0.549000
+color change rgb 146 0.000000 0.407800 0.517600
+color change rgb 147 0.600000 0.776500 1.000000
+color change rgb 148 1.000000 0.847100 0.556900
+color change rgb 149 0.647100 0.458800 0.447100
+color change rgb 150 0.400000 0.498000 0.498000
+color change rgb 151 0.619600 0.388200 0.709800
+color change rgb 152 0.827500 0.478400 0.000000
+color change rgb 153 0.576500 0.000000 0.576500
+color change rgb 154 0.258800 0.619600 0.686300
+color change rgb 155 0.337300 0.086300 0.556900
+color change rgb 156 0.400000 0.200000 0.000000
+color change rgb 157 0.439200 0.866700 1.000000
+color change rgb 158 1.000000 1.000000 0.776500
+color change rgb 159 0.847100 1.000000 0.776500
+color change rgb 160 0.776500 1.000000 0.776500
+color change rgb 161 0.639200 1.000000 0.776500
+color change rgb 162 0.556900 1.000000 0.776500
+color change rgb 163 0.376500 1.000000 0.776500
+color change rgb 164 0.266700 1.000000 0.776500
+color change rgb 165 0.188200 1.000000 0.776500
+color change rgb 166 0.117600 1.000000 0.709800
+color change rgb 167 0.000000 1.000000 0.709800
+color change rgb 168 0.000000 0.898000 0.458800
+color change rgb 169 0.000000 0.827500 0.317600
+color change rgb 170 0.000000 0.749000 0.219600
+color change rgb 171 0.000000 0.666700 0.137300
+color change rgb 172 0.298000 0.756900 1.000000
+color change rgb 173 0.298000 0.647100 1.000000
+color change rgb 174 0.149000 0.576500 0.839200
+color change rgb 175 0.149000 0.486300 0.666700
+color change rgb 176 0.149000 0.400000 0.588200
+color change rgb 177 0.086300 0.329400 0.529400
+color change rgb 178 0.086300 0.356900 0.556900
+color change rgb 179 1.000000 0.819600 0.137300
+color change rgb 180 0.709800 0.709800 0.756900
+color change rgb 181 0.647100 0.329400 0.298000
+color change rgb 182 0.337300 0.349000 0.376500
+color change rgb 183 0.619600 0.309800 0.709800
+color change rgb 184 0.666700 0.356900 0.000000
+color change rgb 185 0.458800 0.309800 0.266700
+color change rgb 186 0.258800 0.509800 0.588200
+color change rgb 187 0.258800 0.000000 0.400000
+color change rgb 188 0.298000 0.098000 0.000000
+color change rgb 189 0.439200 0.666700 0.976500
+color change rgb 190 0.000000 0.729400 1.000000
+color change rgb 191 0.000000 0.627500 1.000000
+color change rgb 192 0.000000 0.556900 1.000000
+color change rgb 193 0.000000 0.498000 0.949000
+color change rgb 194 0.000000 0.419600 0.949000
+color change rgb 195 0.329400 0.356900 0.949000
+color change rgb 196 0.466700 0.356900 0.886300
+color change rgb 197 0.537300 0.368600 0.886300
+color change rgb 198 0.627500 0.207800 0.827500
+color change rgb 199 0.658800 0.168600 0.776500
+color change rgb 200 0.698000 0.117600 0.729400
+color change rgb 201 0.698000 0.047100 0.647100
+color change rgb 202 0.737300 0.047100 0.529400
+color change rgb 203 0.776500 0.000000 0.400000
+color change rgb 204 1.000000 0.498000 0.498000
+color change rgb 205 0.898000 0.400000 0.400000
+color change rgb 206 0.800000 0.298000 0.298000
+color change rgb 207 0.698000 0.200000 0.200000
+color change rgb 208 0.600000 0.098000 0.098000
+color change rgb 209 0.549000 0.000000 0.000000
+color change rgb 210 0.498000 0.000000 0.000000
+color change rgb 211 0.447100 0.000000 0.000000
+color Element H 101
+color Element He 102
+color Element Li 103
+color Element Be 104
+color Element B 105
+color Element C 106
+color Element N 107
+color Element O 108
+color Element F 129          #modified colour
+color Element Ne 110
+color Element Na 111
+color Element Mg 112
+color Element Al 113
+color Element Si 114
+color Element P 115
+color Element S 116
+color Element Cl 117
+color Element Ar 118
+color Element K 119
+color Element Ca 120
+color Element Sc 121
+color Element Ti 122
+color Element V 123
+color Element Cr 124
+color Element Mn 125
+color Element FE 126
+color Element Co 127
+color Element Ni 128
+color Element Cu 129
+color Element Zn 130
+color Element Ga 131
+color Element Ge 132
+color Element As 133
+color Element Se 134
+color Element Br 135
+color Element Kr 136
+color Element Rb 137
+color Element Sr 138
+color Element Y 139
+color Element Zr 140
+color Element Nb 141
+color Element Mo 142
+color Element Tc 143
+color Element Ru 144
+color Element Rh 145
+color Element Pd 146
+color Element Ag 147
+color Element Cd 148
+color Element In 149
+color Element Sn 150
+color Element Sb 151
+color Element Te 152
+color Element I 153
+color Element Xe 154
+color Element Cs 155
+color Element Ba 156
+color Element La 157
+color Element Ce 158
+color Element Pr 159
+color Element Nd 160
+color Element Pm 161
+color Element Sm 162
+color Element Eu 163
+color Element Gd 164
+color Element Tb 165
+color Element Dy 166
+color Element Ho 167
+color Element Er 168
+color Element Tm 169
+color Element Yb 170
+color Element Lu 171
+color Element Hf 172
+color Element Ta 173
+color Element W 174
+color Element Re 175
+color Element Os 176
+color Element Ir 177
+color Element Pt 178
+color Element Au 179
+color Element Hg 180
+color Element Tl 181
+color Element Pb 182
+color Element Bi 183
+color Element Po 184
+color Element At 185
+color Element Rn 186
+color Element Fr 187
+color Element Ra 188
+color Element Ac 189
+color Element Th 190
+color Element Pa 191
+color Element U 192
+color Element Np 193
+color Element Pu 194
+color Element Am 195
+color Element Cm 196
+color Element Bk 197
+color Element Cf 198
+color Element Es 199
+color Element Fm 200
+color Element Md 201
+color Element No 202
+color Element Lr 203
+color Element Rf 204
+color Element Db 205
+color Element Sg 206
+color Element Bh 207
+color Element Hs 208
+color Element Mt 209
+color Element Ds 210
+color Element Rg 211
+mol top 3
+[atomselect top "index 183 to 187 116 179"] setbonds {{114 117 183} {182 183 181 180} {184 179 186 185 187 116} {191 183 188} {195 183 192} {183 196 199} {203 183 200}}
+#change backbone to carbon grey
+mol color Element
+mol representation NewCartoon 0.300000 10.000000 4.100000 0
+mol selection backbone
+mol material Opaque
+mol modrep 0 3
+#change isosurface colour
+mol top 0
+mol modcolor 0 top ColorID 29
+mol modcolor 1 top ColorID 22
+mol top 1
+mol modcolor 0 top ColorID 29
+mol modcolor 1 top ColorID 22
+#fix cube pbc
+mol top 1
+mol showperiodic 1 1 Z
+mol numperiodic 1 1 1
+#rotate view
+rotate x by 270
+rotate y by 180
+scale by 0.9
+#render Tachyon vmdscene.dat "/usr/local/lib/vmd/tachyon_LINUXAMD64" -aasamples 36 %s -format BMP -o full.bmp -res 5500 3000

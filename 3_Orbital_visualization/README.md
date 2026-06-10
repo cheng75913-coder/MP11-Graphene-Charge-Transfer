@@ -32,4 +32,4 @@ Sample CP2K output files from a C1 conformation calculation are available to dow
 
 * `mpg-BWF_1_00357_2-1_0.cube`  ——MP-11 LUMO
 
-* `mpg-BWF_2_01024_2-1_0.cube`  ——Graphene LUMO
+* `mpg-BWF_2_01024_2-1_0.cube`  ——Graphene HOMO
